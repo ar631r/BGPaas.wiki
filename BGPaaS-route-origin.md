@@ -123,7 +123,7 @@ Following changes are implemented in Controller to define a new origin field.
 
 ####4.1.3.1 BgpAttrOrigin:
 
-+ **bgp_attr_base.h:** The BgpAttribute class defines an enumeration of Code which contain the BGP Attributes.  Origin being a part of BGP is assigned value 1.
++ **bgp_attr_base.h:** The BgpAttribute class defines an enumeration of code which contain the BGP Attributes.  Origin being a part of BGP is assigned value 1.
 
 + In **bgp_attr.h**, the structure BgpAttr inherits BgpAttribute. This structure contains methods and attributes for manipulating Origin.
 
