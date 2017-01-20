@@ -44,7 +44,7 @@ Describe pros and cons of alternatives considered.
 
 + Add a new XSD element called “bgp-origin” in the type BgpSessionAttributes. This is the data type that is associated with bgp peering sessions.
 
-+ Execute the command **scons controller/src/api-lib**. This command builds the Python client api library that we will use later on to set the new configuration parameter. You can poke around at the generated code: **grep bgp-origin build/debug/api-lib/vnc_api/gen/**
++ Execute the command **scons controller/src/api-lib**. This command builds the Python client api library that we will use later on to set the new configuration parameter. One can poke around at the generated code: **grep bgp-origin build/debug/api-lib/vnc_api/gen/**
 
 + Add bpp_origin in bgp_sess_attrs in **controller/src/config/utils/provision_bgp.py**.
 
